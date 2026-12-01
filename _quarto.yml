@@ -1,0 +1,17 @@
+project:
+  type: website
+  output-dir: docs
+  render:
+    - index.qmd
+  resources:
+    - .nojekyll
+
+website:
+  title: "DS 115: Exploring Data Science"
+
+format:
+  html:
+    theme: cosmo
+    css: site.css
+    toc: false
+    lang: en

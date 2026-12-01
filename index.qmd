@@ -1,0 +1,22 @@
+---
+title: "DS 115: Exploring Data Science"
+author: "Department of Statistics | Brigham Young University"
+subtitle: "A six-lecture introduction to the field"
+---
+
+DS 115 is a six-lecture course that introduces students to the field of data science — what the field is and why it is so broad, what people actually do with data, and where it can take them academically and professionally. Each lecture has its own site with the slide deck and supporting materials.
+
+## The six lectures
+
+1. [Lecture 1 — What is Data Science, and why is it so broad?](https://DS-115.github.io/ds115-lecture-1/) — An introduction to the field and why it spans so many areas of work and study.
+2. [Lecture 2 — From Observations to Answers](https://DS-115.github.io/ds115-lecture-2/) — Exploring, cleaning, and summarizing student success data, and making a simple prediction.
+3. [Lecture 3 — Data Science in the Workplace](https://DS-115.github.io/ds115-lecture-3/) — What employers mean by "data science," examined through real job postings.
+4. [Lecture 4 — Academic Pathways](https://DS-115.github.io/ds115-lecture-4/) — The Data Science program, related programs, MAP/MyMAP, and advising.
+5. [Lecture 5 — Building Your BYU Experience](https://DS-115.github.io/ds115-lecture-5/) — Clubs, research, informational interviews, and past BYU events.
+6. [Lecture 6 — Where Can Data Science Take Me?](https://DS-115.github.io/ds115-lecture-6/) — Careers, graduate education, the final reflection, and course feedback.
+
+## For the instructor
+
+- Each lecture lives in its own repository in the [DS-115 organization](https://github.com/DS-115): `ds115-lecture-1` through `ds115-lecture-6`. This course-home site is the `ds115` repository.
+- Every site is built with [Quarto](https://quarto.org). Pushing to `main` re-renders the site via GitHub Actions and updates the published page automatically.
+- The [lecture repositories' READMEs](https://github.com/DS-115) explain how to view and rebuild each site locally.
