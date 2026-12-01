@@ -1,0 +1,23 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "DS 115: Exploring Data Science",
+    "section": "",
+    "text": "DS 115 is a six-lecture course that introduces students to the field of data science — what the field is and why it is so broad, what people actually do with data, and where it can take them academically and professionally. Each lecture has its own site with the slide deck and supporting materials."
+  },
+  {
+    "objectID": "index.html#the-six-lectures",
+    "href": "index.html#the-six-lectures",
+    "title": "DS 115: Exploring Data Science",
+    "section": "The six lectures",
+    "text": "The six lectures\n\nLecture 1 — What is Data Science, and why is it so broad? — An introduction to the field and why it spans so many areas of work and study.\nLecture 2 — From Observations to Answers — Exploring, cleaning, and summarizing student success data, and making a simple prediction.\nLecture 3 — Data Science in the Workplace — What employers mean by “data science,” examined through real job postings.\nLecture 4 — Academic Pathways — The Data Science program, related programs, MAP/MyMAP, and advising.\nLecture 5 — Building Your BYU Experience — Clubs, research, informational interviews, and past BYU events.\nLecture 6 — Where Can Data Science Take Me? — Careers, graduate education, the final reflection, and course feedback."
+  },
+  {
+    "objectID": "index.html#for-the-instructor",
+    "href": "index.html#for-the-instructor",
+    "title": "DS 115: Exploring Data Science",
+    "section": "For the instructor",
+    "text": "For the instructor\n\nEach lecture lives in its own repository in the DS-115 organization: ds115-lecture-1 through ds115-lecture-6. This course-home site is the ds115 repository.\nEvery site is built with Quarto. Pushing to main re-renders the site via GitHub Actions and updates the published page automatically.\nThe lecture repositories’ READMEs explain how to view and rebuild each site locally."
+  }
+]
